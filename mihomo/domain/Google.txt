@@ -1,5 +1,5 @@
 # NAME: Google
-# TOTAL: 1078
+# TOTAL: 1079
 # NOTE: base rule entries
 
 +.0emm.com
@@ -209,6 +209,7 @@
 +.gateway.dev
 +.gbiz
 +.gcr.io
++.gemma.ai
 +.gerritcodereview.com
 +.get.app
 +.get.dev

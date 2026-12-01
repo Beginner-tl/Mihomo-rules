@@ -1,5 +1,5 @@
 # NAME: AI
-# TOTAL: 305
+# TOTAL: 306
 # NOTE: mirrored base entries with exact exclusions
 
 +.agentclientprotocol.com
@@ -108,6 +108,7 @@
 +.gemini.google
 +.gemini.google.com
 +.gemini.gstatic.com
++.gemma.ai
 +.generativeai.google
 +.generativelanguage.googleapis.com
 +.githubcopilot.com

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T22:47:17.151561+00:00",
+  "generated_at": "2026-12-01T07:09:05.887713+00:00",
   "base_rules": {
     "branch": "release",
-    "commit": "622bbf49e9cbfbe4722d0cdd748ba8f62d77b9b4"
+    "commit": "27dd242cbf6095bbb4a3c6481d1a567bd3a68408"
   },
   "mirrored_mrs": 58,
   "mirrored_txt": 58,
-  "derived_entries": 33018,
+  "derived_entries": 33065,
   "download_entries": 523,
   "custom_entries": {
     "CrossBorder": 27
@@ -14,7 +14,7 @@
   "mrs_artifacts": [
     {
       "path": "domain/AI.mrs",
-      "bytes": 3000
+      "bytes": 3007
     },
     {
       "path": "domain/Advertising.mrs",
@@ -54,7 +54,7 @@
     },
     {
       "path": "domain/Dev.mrs",
-      "bytes": 6785
+      "bytes": 6987
     },
     {
       "path": "domain/Direct.mrs",
@@ -82,11 +82,11 @@
     },
     {
       "path": "domain/GameStore.mrs",
-      "bytes": 9649
+      "bytes": 9701
     },
     {
       "path": "domain/Games.mrs",
-      "bytes": 10149
+      "bytes": 10192
     },
     {
       "path": "domain/Gemini.mrs",
@@ -98,7 +98,7 @@
     },
     {
       "path": "domain/Google.mrs",
-      "bytes": 8973
+      "bytes": 8984
     },
     {
       "path": "domain/HBO.mrs",
@@ -114,7 +114,7 @@
     },
     {
       "path": "domain/Microsoft.mrs",
-      "bytes": 7941
+      "bytes": 7963
     },
     {
       "path": "domain/Netflix.mrs",
@@ -122,7 +122,7 @@
     },
     {
       "path": "domain/NewsMedia.mrs",
-      "bytes": 14381
+      "bytes": 14629
     },
     {
       "path": "domain/OneDrive.mrs",
@@ -138,7 +138,7 @@
     },
     {
       "path": "domain/Porn.mrs",
-      "bytes": 51687
+      "bytes": 51527
     },
     {
       "path": "domain/Private.mrs",
@@ -146,7 +146,7 @@
     },
     {
       "path": "domain/Proxy.mrs",
-      "bytes": 200102
+      "bytes": 200376
     },
     {
       "path": "domain/SocialMedia.mrs",
@@ -182,7 +182,7 @@
     },
     {
       "path": "domain/Tracking.mrs",
-      "bytes": 5465
+      "bytes": 5468
     },
     {
       "path": "domain/Twitter.mrs",
@@ -210,11 +210,11 @@
     },
     {
       "path": "ip/China.mrs",
-      "bytes": 37562
+      "bytes": 38100
     },
     {
       "path": "ip/Cloudflare.mrs",
-      "bytes": 5545
+      "bytes": 5595
     },
     {
       "path": "ip/Emby.mrs",
@@ -222,11 +222,11 @@
     },
     {
       "path": "ip/Facebook.mrs",
-      "bytes": 536
+      "bytes": 540
     },
     {
       "path": "ip/Google.mrs",
-      "bytes": 7762
+      "bytes": 7715
     },
     {
       "path": "ip/Netflix.mrs",
@@ -260,7 +260,7 @@
   "txt_artifacts": [
     {
       "path": "domain/AI.txt",
-      "bytes": 5962
+      "bytes": 5973
     },
     {
       "path": "domain/Advertising.txt",
@@ -300,7 +300,7 @@
     },
     {
       "path": "domain/Dev.txt",
-      "bytes": 13129
+      "bytes": 13212
     },
     {
       "path": "domain/Direct.txt",
@@ -328,11 +328,11 @@
     },
     {
       "path": "domain/GameStore.txt",
-      "bytes": 18567
+      "bytes": 18655
     },
     {
       "path": "domain/Games.txt",
-      "bytes": 19259
+      "bytes": 19347
     },
     {
       "path": "domain/Gemini.txt",
@@ -344,7 +344,7 @@
     },
     {
       "path": "domain/Google.txt",
-      "bytes": 18532
+      "bytes": 18543
     },
     {
       "path": "domain/HBO.txt",
@@ -360,7 +360,7 @@
     },
     {
       "path": "domain/Microsoft.txt",
-      "bytes": 15907
+      "bytes": 15945
     },
     {
       "path": "domain/Netflix.txt",
@@ -368,7 +368,7 @@
     },
     {
       "path": "domain/NewsMedia.txt",
-      "bytes": 27310
+      "bytes": 27696
     },
     {
       "path": "domain/OneDrive.txt",
@@ -384,7 +384,7 @@
     },
     {
       "path": "domain/Porn.txt",
-      "bytes": 107311
+      "bytes": 107309
     },
     {
       "path": "domain/Private.txt",
@@ -392,7 +392,7 @@
     },
     {
       "path": "domain/Proxy.txt",
-      "bytes": 462450
+      "bytes": 463197
     },
     {
       "path": "domain/SocialMedia.txt",
@@ -428,7 +428,7 @@
     },
     {
       "path": "domain/Tracking.txt",
-      "bytes": 9620
+      "bytes": 9630
     },
     {
       "path": "domain/Twitter.txt",
@@ -456,11 +456,11 @@
     },
     {
       "path": "ip/China.txt",
-      "bytes": 154188
+      "bytes": 155456
     },
     {
       "path": "ip/Cloudflare.txt",
-      "bytes": 14168
+      "bytes": 14296
     },
     {
       "path": "ip/Emby.txt",
@@ -472,7 +472,7 @@
     },
     {
       "path": "ip/Google.txt",
-      "bytes": 146297
+      "bytes": 141865
     },
     {
       "path": "ip/Netflix.txt",

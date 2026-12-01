@@ -1,5 +1,5 @@
 # NAME: GameStore
-# TOTAL: 1007
+# TOTAL: 1012
 # NOTE: derived rule entries
 
 +.100classicbooks.com
@@ -115,6 +115,7 @@
 +.championshipseriesleague.com
 +.changyou.com
 +.chillingo.com
++.chunithm.wahlap.com
 +.chunkbase.com
 +.clash.com
 +.clashmini.com
@@ -215,6 +216,7 @@
 +.faceit-cdn.net
 +.faceit.com
 +.fanatical.com
++.fce.gg
 +.feihuo.com
 +.ficgs.com
 +.fifastreet.com
@@ -370,6 +372,7 @@
 +.maddenseason.info
 +.maddenseason.net
 +.maddenseason.org
++.maimai.wahlap.com
 +.makearmanotwar.com
 +.marioandluigidreamteam.com
 +.mariobroswii.com
@@ -736,6 +739,7 @@
 +.tarkov.com
 +.teamneedforspeed.com
 +.tellmewhygame.com
++.tgk-wcaime.wahlap.com
 +.tgpro.top
 +.tgprocs.net
 +.thedreadwolfrises.com
@@ -787,6 +791,7 @@
 +.vrzwk.com
 +.vrzwk.net
 +.vrzwk.top
++.wahlap.net
 +.wanmei.com
 +.wargaming.com
 +.wargaming.net

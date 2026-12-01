@@ -1,5 +1,5 @@
 # NAME: Microsoft
-# TOTAL: 762
+# TOTAL: 763
 # NOTE: base rule entries
 
 +.1drv.com
@@ -644,6 +644,7 @@
 +.xboxstudios.com
 +.xbx.lv
 +.yammer.com
+aurora-customization-usw2.lithium.com
 az764295.vo.msecnd.net
 azure.microsoft.com
 azuremarketplace.microsoft.com
