@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T14:01:40.715890+00:00",
+  "generated_at": "2026-12-03T18:22:15.181722+00:00",
   "base_rules": {
     "branch": "release",
-    "commit": "27dd242cbf6095bbb4a3c6481d1a567bd3a68408"
+    "commit": "75a46b27cf378872a11ccc81e9ae5b1ff6428f55"
   },
   "mirrored_mrs": 58,
   "mirrored_txt": 58,
@@ -14,7 +14,7 @@
   "mrs_artifacts": [
     {
       "path": "domain/AI.mrs",
-      "bytes": 3007
+      "bytes": 3008
     },
     {
       "path": "domain/Advertising.mrs",
@@ -260,7 +260,7 @@
   "txt_artifacts": [
     {
       "path": "domain/AI.txt",
-      "bytes": 5973
+      "bytes": 6005
     },
     {
       "path": "domain/Advertising.txt",
