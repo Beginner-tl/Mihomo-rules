@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T22:45:13.925100+00:00",
+  "generated_at": "2026-12-06T22:51:58.768400+00:00",
   "base_rules": {
     "branch": "release",
-    "commit": "d878e62d374d48a5ee02dce3ca658cc7c525c42d"
+    "commit": "72d48b1fcca03775c223de3c666d9a74b6232933"
   },
   "mirrored_mrs": 58,
   "mirrored_txt": 58,
-  "derived_entries": 33065,
+  "derived_entries": 33083,
   "download_entries": 523,
   "custom_entries": {
     "CrossBorder": 27
@@ -14,7 +14,7 @@
   "mrs_artifacts": [
     {
       "path": "domain/AI.mrs",
-      "bytes": 3008
+      "bytes": 3064
     },
     {
       "path": "domain/Advertising.mrs",
@@ -22,7 +22,7 @@
     },
     {
       "path": "domain/Apple.mrs",
-      "bytes": 16780
+      "bytes": 16804
     },
     {
       "path": "domain/AppleCN.mrs",
@@ -82,11 +82,11 @@
     },
     {
       "path": "domain/GameStore.mrs",
-      "bytes": 9701
+      "bytes": 9782
     },
     {
       "path": "domain/Games.mrs",
-      "bytes": 10192
+      "bytes": 10315
     },
     {
       "path": "domain/Gemini.mrs",
@@ -146,7 +146,7 @@
     },
     {
       "path": "domain/Proxy.mrs",
-      "bytes": 200376
+      "bytes": 200338
     },
     {
       "path": "domain/SocialMedia.mrs",
@@ -182,7 +182,7 @@
     },
     {
       "path": "domain/Tracking.mrs",
-      "bytes": 5468
+      "bytes": 3925
     },
     {
       "path": "domain/Twitter.mrs",
@@ -210,11 +210,11 @@
     },
     {
       "path": "ip/China.mrs",
-      "bytes": 38100
+      "bytes": 24673
     },
     {
       "path": "ip/Cloudflare.mrs",
-      "bytes": 5595
+      "bytes": 5519
     },
     {
       "path": "ip/Emby.mrs",
@@ -226,7 +226,7 @@
     },
     {
       "path": "ip/Google.mrs",
-      "bytes": 7715
+      "bytes": 7670
     },
     {
       "path": "ip/Netflix.mrs",
@@ -260,7 +260,7 @@
   "txt_artifacts": [
     {
       "path": "domain/AI.txt",
-      "bytes": 6005
+      "bytes": 6148
     },
     {
       "path": "domain/Advertising.txt",
@@ -268,7 +268,7 @@
     },
     {
       "path": "domain/Apple.txt",
-      "bytes": 35102
+      "bytes": 35218
     },
     {
       "path": "domain/AppleCN.txt",
@@ -328,11 +328,11 @@
     },
     {
       "path": "domain/GameStore.txt",
-      "bytes": 18655
+      "bytes": 18808
     },
     {
       "path": "domain/Games.txt",
-      "bytes": 19347
+      "bytes": 19525
     },
     {
       "path": "domain/Gemini.txt",
@@ -392,7 +392,7 @@
     },
     {
       "path": "domain/Proxy.txt",
-      "bytes": 463197
+      "bytes": 463250
     },
     {
       "path": "domain/SocialMedia.txt",
@@ -428,7 +428,7 @@
     },
     {
       "path": "domain/Tracking.txt",
-      "bytes": 9630
+      "bytes": 6458
     },
     {
       "path": "domain/Twitter.txt",
@@ -456,11 +456,11 @@
     },
     {
       "path": "ip/China.txt",
-      "bytes": 155456
+      "bytes": 86811
     },
     {
       "path": "ip/Cloudflare.txt",
-      "bytes": 14296
+      "bytes": 14090
     },
     {
       "path": "ip/Emby.txt",
@@ -468,11 +468,11 @@
     },
     {
       "path": "ip/Facebook.txt",
-      "bytes": 2166
+      "bytes": 2206
     },
     {
       "path": "ip/Google.txt",
-      "bytes": 141865
+      "bytes": 138732
     },
     {
       "path": "ip/Netflix.txt",
