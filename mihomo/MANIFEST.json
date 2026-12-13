@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T08:20:55.570461+00:00",
+  "generated_at": "2026-12-13T06:32:56.028849+00:00",
   "base_rules": {
     "branch": "release",
-    "commit": "fb1cbf48e91256e49e969d7b0390f3f405f10bc7"
+    "commit": "11b8b8c9bc6353393cecdd9d3acf4fd9184edfd0"
   },
   "mirrored_mrs": 58,
   "mirrored_txt": 58,
-  "derived_entries": 33083,
+  "derived_entries": 33084,
   "download_entries": 523,
   "custom_entries": {
     "CrossBorder": 27
@@ -146,7 +146,7 @@
     },
     {
       "path": "domain/Proxy.mrs",
-      "bytes": 200338
+      "bytes": 200379
     },
     {
       "path": "domain/SocialMedia.mrs",
@@ -392,7 +392,7 @@
     },
     {
       "path": "domain/Proxy.txt",
-      "bytes": 463250
+      "bytes": 463263
     },
     {
       "path": "domain/SocialMedia.txt",

@@ -1,5 +1,5 @@
 # NAME: Proxy
-# TOTAL: 27605
+# TOTAL: 27606
 # NOTE: derived rule entries
 
 +.000webhost.com
@@ -4722,6 +4722,7 @@
 +.buycheapbeatsdreuk.com
 +.buydrdrebeatbox.com
 +.buyfast-paysmart.net
++.buygpt.pro
 +.buyingfacebooklikes.com
 +.buyitnow.com
 +.buyitnow.net
