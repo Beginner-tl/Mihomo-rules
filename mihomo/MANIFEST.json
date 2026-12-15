@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T06:38:10.578055+00:00",
+  "generated_at": "2026-12-15T12:55:11.057342+00:00",
   "base_rules": {
     "branch": "release",
-    "commit": "11b8b8c9bc6353393cecdd9d3acf4fd9184edfd0"
+    "commit": "e9e7dc3dd98ae63fa7d8b40a6db4998bfbef6222"
   },
   "mirrored_mrs": 58,
   "mirrored_txt": 58,
-  "derived_entries": 33084,
+  "derived_entries": 33088,
   "download_entries": 523,
   "custom_entries": {
     "CrossBorder": 27
@@ -14,7 +14,7 @@
   "mrs_artifacts": [
     {
       "path": "domain/AI.mrs",
-      "bytes": 3064
+      "bytes": 3071
     },
     {
       "path": "domain/Advertising.mrs",
@@ -30,7 +30,7 @@
     },
     {
       "path": "domain/Bybit.mrs",
-      "bytes": 226
+      "bytes": 336
     },
     {
       "path": "domain/China.mrs",
@@ -50,7 +50,7 @@
     },
     {
       "path": "domain/Crypto.mrs",
-      "bytes": 4967
+      "bytes": 5042
     },
     {
       "path": "domain/Dev.mrs",
@@ -146,7 +146,7 @@
     },
     {
       "path": "domain/Proxy.mrs",
-      "bytes": 200379
+      "bytes": 200453
     },
     {
       "path": "domain/SocialMedia.mrs",
@@ -210,11 +210,11 @@
     },
     {
       "path": "ip/China.mrs",
-      "bytes": 24673
+      "bytes": 24853
     },
     {
       "path": "ip/Cloudflare.mrs",
-      "bytes": 5519
+      "bytes": 5499
     },
     {
       "path": "ip/Emby.mrs",
@@ -226,7 +226,7 @@
     },
     {
       "path": "ip/Google.mrs",
-      "bytes": 7670
+      "bytes": 7722
     },
     {
       "path": "ip/Netflix.mrs",
@@ -260,7 +260,7 @@
   "txt_artifacts": [
     {
       "path": "domain/AI.txt",
-      "bytes": 6148
+      "bytes": 6170
     },
     {
       "path": "domain/Advertising.txt",
@@ -276,7 +276,7 @@
     },
     {
       "path": "domain/Bybit.txt",
-      "bytes": 284
+      "bytes": 410
     },
     {
       "path": "domain/China.txt",
@@ -296,7 +296,7 @@
     },
     {
       "path": "domain/Crypto.txt",
-      "bytes": 8613
+      "bytes": 8685
     },
     {
       "path": "domain/Dev.txt",
@@ -392,7 +392,7 @@
     },
     {
       "path": "domain/Proxy.txt",
-      "bytes": 463263
+      "bytes": 463286
     },
     {
       "path": "domain/SocialMedia.txt",
@@ -456,11 +456,11 @@
     },
     {
       "path": "ip/China.txt",
-      "bytes": 86811
+      "bytes": 87343
     },
     {
       "path": "ip/Cloudflare.txt",
-      "bytes": 14090
+      "bytes": 14025
     },
     {
       "path": "ip/Emby.txt",
@@ -468,11 +468,11 @@
     },
     {
       "path": "ip/Facebook.txt",
-      "bytes": 2206
+      "bytes": 2186
     },
     {
       "path": "ip/Google.txt",
-      "bytes": 138732
+      "bytes": 135910
     },
     {
       "path": "ip/Netflix.txt",

@@ -1,5 +1,5 @@
 # NAME: AI
-# TOTAL: 315
+# TOTAL: 317
 # NOTE: mirrored base entries with exact exclusions
 
 +.agentclientprotocol.com
@@ -202,6 +202,8 @@
 +.pplx.ai
 +.proactivebackend-pa.googleapis.com
 +.qoder.com
++.qwen.ai
++.qwenlm.ai
 +.replicate.com
 +.replika.com
 +.robinfrontend-pa.googleapis.com
