@@ -1,11 +1,12 @@
 # NAME: GameStore
-# TOTAL: 1024
+# TOTAL: 1100
 # NOTE: derived rule entries
 
 +.100classicbooks.com
 +.123u.com
 +.17173.com
 +.17173cdn.com
++.17roco.com
 +.1y.com
 +.1ycdn.com
 +.2k.com
@@ -40,14 +41,18 @@
 +.activision.com
 +.activisionblizzard.com
 +.activisionblizzardmedia.com
++.aki-game.com
++.aki-game2.com
 +.aligames.com
 +.amdgaming.com
 +.amiibo.com
 +.anthemgame.com
 +.anthemthegame.com
++.anticheatexpert.com
 +.apexlegends.com
 +.appeeres.com
 +.arcraiders.com
++.arknights.com
 +.arma3.com
 +.armaplatform.com
 +.artstation.com
@@ -58,6 +63,7 @@
 +.ayudanintendo.com
 +.battle.net
 +.battlebreakers.com
++.battlecare.net
 +.battlefield.com
 +.battlefield1943.com
 +.battlefield3.com
@@ -69,6 +75,7 @@
 +.battlefront2.com
 +.battlefrontii.com
 +.battlelog.com
++.bcfmglobal.com
 +.bejeweledstars.com
 +.bejewled-stars.com
 +.benefitsforeveryworld.com
@@ -125,6 +132,7 @@
 +.clashroyale.com
 +.clashroyaleapp.com
 +.client-update.queniuqe.com
++.codm.com
 +.commandandconquer.com
 +.conquerwithcharacter.com
 +.convrgencegame.com
@@ -220,6 +228,7 @@
 +.fanatical.com
 +.fce.gg
 +.feihuo.com
++.ffbuddy.com
 +.ficgs.com
 +.fifastreet.com
 +.fifastreet3.com
@@ -246,6 +255,9 @@
 +.game-repack.site
 +.gameabc.com
 +.gamebanana.com
++.gamebonfire.com
++.gameitop.com
++.gameloop.com
 +.gamemei.com
 +.gamepass.com
 +.gamesfirsthelsinki.com
@@ -262,6 +274,12 @@
 +.garena.tw
 +.garena.vn
 +.garenanow.com
++.gcloudcs.com
++.gcloudcstest.com
++.gcloudcstestonly.com
++.gclouddolphin.com
++.gcloudsdk.com
++.gcloudsvcs.com
 +.genshinimpact.com
 +.ghostgames.com
 +.giratina.com
@@ -273,24 +291,33 @@
 +.gog.com
 +.gogalaxy.com
 +.gooblox.com
++.goto-game.com
++.goto-game.mobi
++.goto-game.org
++.gotolink.net
 +.gpstatic.com
 +.gstore.val.manlaxy.com
++.gtgres.com
 +.guoping123.com
 +.hackyourconsole.com
 +.haohaowan.net
 +.happyelements.com
++.happyhlddz.com
 +.hayday.com
 +.haydaygame.com
++.hdyxgame.com
 +.heavenlywind.cc
 +.hero.com
 +.heroesofdragonage.com
 +.heroesofthestorm.com
 +.heroesports.com
 +.herogame.com
++.hgto.cc
 +.highmoonstudios.com
 +.historyofdota.com
 +.historyofdota.net
 +.historyofdota.org
++.hkgcloudcs.com
 +.honkaiimpact3.com
 +.honkaistarrail.com
 +.hoyo.link
@@ -300,8 +327,12 @@
 +.humancoexperience.com
 +.humblebundle.com
 +.hutpromos.com
++.hycdn.com
++.hypergryph.com
++.hypergryph.net
 +.hyprsense.com
 +.i3839.com
++.ihappystudio.com
 +.ihykb.com
 +.industrialtoys.com
 +.infinityward.com
@@ -334,6 +365,11 @@
 +.konamistyle.jp
 +.kraftonde.com
 +.ku25.com
++.kurobbs.com
++.kurogame.com
++.kurogame.xyz
++.kurogames-ads.com
++.kurogames.com
 +.kyurem.com
 +.langrenclub.com
 +.laohu.com
@@ -374,11 +410,15 @@
 +.lovengame.com
 +.loverslab.com
 +.lowiro.com
++.ludoworld.net
 +.maddenchampionship.com
 +.maddenrewards.com
 +.maddenseason.info
 +.maddenseason.net
 +.maddenseason.org
++.mahjongai.net
++.mahjongcup.com
++.mahjongcup.net
 +.maimai.wahlap.com
 +.makearmanotwar.com
 +.marioandluigidreamteam.com
@@ -390,7 +430,9 @@
 +.masseffectarchives.com
 +.masteroforion.com
 +.maxis.com
++.metalrevolution.com
 +.mhystatic.com
++.midasbuy.com
 +.mihayo.com
 +.mihayou.com
 +.mihoyo.com
@@ -418,6 +460,8 @@
 +.mojang.com
 +.molesports.com
 +.morefreegame.com
++.mszdld.com
++.mszdld.net
 +.muvluv-girls-garden.com
 +.mysims.com
 +.mysimsracing.com
@@ -426,6 +470,7 @@
 +.mythicentertainment.net
 +.mythicgames.com
 +.n0vadesktop.com
++.nagcloudcs.com
 +.namemc.com
 +.needforspeed.com
 +.needforspeedboost.com
@@ -450,6 +495,8 @@
 +.nexon.net
 +.nexoncdn.co.kr
 +.nexongames.co.kr
++.nextstudios.com
++.nextworkshop.net
 +.nexus-cdn.com
 +.nexusmods.com
 +.nfsworld.com
@@ -497,6 +544,7 @@
 +.nintendowii.com
 +.noxygames.com
 +.nzsiteres.com
++.octavedge.com
 +.offworldindustries.com
 +.offworldindustries.net
 +.op.gg
@@ -563,7 +611,10 @@
 +.projectapex.com
 +.projectmoon.studio
 +.protondb.com
++.proximabeta.com
 +.pubg.com
++.pubghelper.com
++.pubgtool.com
 +.pvp.net
 +.pvp.tv
 +.pvzgw2.com
@@ -585,6 +636,7 @@
 +.rbxlabs.com
 +.rbxtrk.com
 +.reachthefinals.com
++.realcybertron.com
 +.realityscan.com
 +.renovacionxboxlive.com
 +.resella.jp
@@ -603,7 +655,9 @@
 +.riotgames.tv
 +.riotpin.com
 +.riotpoints.com
++.rmwxgame.com
 +.ro-blox.com
++.ro.com
 +.roadblocks.com
 +.roblocks.com
 +.roblox-api.arkoselabs.com
@@ -662,6 +716,8 @@
 +.skate2.com
 +.sketchfab.com
 +.skinswap.com
++.skland.com
++.skland.net
 +.skylanders.com
 +.sl916.com
 +.sledgehammergames.com
@@ -742,11 +798,22 @@
 +.swjfo.com
 +.swtor.com
 +.swtor.net
++.syxlgame.com
 +.take2games.com
 +.tanwan.com
++.tapapks.com
++.tapimg.com
++.tapimg.net
++.taptap.com
++.taptapdada.com
 +.tarkov.com
++.tcfmglobal.com
 +.teamneedforspeed.com
 +.tellmewhygame.com
++.tencent-gcloud.com
++.tencentstart.com
++.texasholdemcup.com
++.texasholdemcup.net
 +.tgk-wcaime.wahlap.com
 +.tgpro.top
 +.tgprocs.net
@@ -765,6 +832,7 @@
 +.tiancitycdn.com
 +.tiberiumalliances.com
 +.tiburon.com
++.timibase.com
 +.titanfall.com
 +.tnt-ea.com
 +.tonyhawk.com
@@ -791,6 +859,7 @@
 +.uplay.com
 +.valve.net
 +.valvesoftware.com
++.videoxiaoyouxi.com
 +.vigorgame.com
 +.visceralgames.com
 +.vrchat.cloud
@@ -811,6 +880,7 @@
 +.wbagora.com
 +.wbgames.com
 +.wbinsights.com
++.wcbygame.com
 +.wgcdn.co
 +.wgcrowd.io
 +.wii-u.com
@@ -858,9 +928,12 @@
 +.xboxservices.com
 +.xboxstudios.com
 +.xbx.lv
++.xd.com
++.xdcdn.net
 +.xdsummit.com
 +.xenoblade.com
 +.xhlsgs.com
++.xindong.com
 +.xinwuji.com
 +.xishanju.com
 +.xn--mts47c3w9b1qr.net
@@ -884,11 +957,16 @@
 +.youba.com
 +.yuanshen.com
 +.yugioh-card.com
++.yxdmgame.com
 +.yxhapi.com
 +.yxhhdl.com
 +.yxhimg.com
++.yxwsgame.com
++.yzyxgame.com
++.zcjbgame.com
 +.zenlesszonezero.com
 +.zhuoyou.com
++.zhuoyuegame.com
 +.zjshulong.com
 +.zt-g.com
 +.ztgame.com
@@ -957,14 +1035,12 @@ pubg1.battleye.com
 roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 roblox-poc.global.ssl.fastly.net
 robloxcorp.s.llnwi.net
-rtm.tnt-ea.com
 s.team
 s3cdn.virtamate.com
 sentry.ppy.sh
 shop.battle.net
 spectator.ppy.sh
 srv.scalibur.io
-ssl-lvlt.cdn.ea.com
 steam.tv
 steambroadcast.akamaized.net
 steamcdn-a.akamaihd.net

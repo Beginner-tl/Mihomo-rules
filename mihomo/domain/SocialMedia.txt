@@ -1,5 +1,5 @@
 # NAME: SocialMedia
-# TOTAL: 635
+# TOTAL: 633
 # NOTE: base rule entries
 
 +.9ineverse.com
@@ -633,7 +633,5 @@ e122475.dscg.akamaiedge.net
 fbcdn-a.akamaihd.net
 licdn.cn.cdn20.com
 linkedin.sc.omtrdc.net
-st-ok-pts.cdn-vk.ru
-st-ok.cdn-vk.ru
 stats.vk-portal.net
 target.vk.com

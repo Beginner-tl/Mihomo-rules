@@ -1,5 +1,5 @@
 # NAME: YouTube
-# TOTAL: 178
+# TOTAL: 179
 # NOTE: base rule entries
 
 +.ads.youtube.com
@@ -10,6 +10,7 @@
 +.withyoutube.com
 +.youtu.be
 +.youtube
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube-ui.l.google.com
 +.youtube.ae
