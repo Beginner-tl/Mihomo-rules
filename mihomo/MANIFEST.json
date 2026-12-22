@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T23:10:58.081346+00:00",
+  "generated_at": "2026-12-22T21:37:40.242641+00:00",
   "base_rules": {
     "branch": "release",
-    "commit": "7a9875451b8513dace2f123e4db8f47d91b70f4b"
+    "commit": "5ae861087d31d885f957622d9b85ba50b7693988"
   },
   "mirrored_mrs": 58,
   "mirrored_txt": 58,
