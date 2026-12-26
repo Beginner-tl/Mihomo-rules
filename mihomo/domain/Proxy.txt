@@ -1,5 +1,5 @@
 # NAME: Proxy
-# TOTAL: 28386
+# TOTAL: 28387
 # NOTE: derived rule entries
 
 +.000webhost.com
@@ -25290,6 +25290,7 @@
 +.weldberies.ru
 +.weldberres.ru
 +.weldberric.ru
++.welib.gl
 +.wellberes.ru
 +.wellberies.ru
 +.wellfuckedwife.com

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T21:26:36.379134+00:00",
+  "generated_at": "2026-12-26T20:15:36.238314+00:00",
   "base_rules": {
     "branch": "release",
-    "commit": "58427b203d94c38a7e2e61c9cd8a89b1a31e9644"
+    "commit": "84721944eb33052bba3a47074add499e9f62f8ef"
   },
   "mirrored_mrs": 58,
   "mirrored_txt": 58,
-  "derived_entries": 33940,
+  "derived_entries": 33937,
   "download_entries": 523,
   "custom_entries": {
     "CrossBorder": 27
@@ -58,7 +58,7 @@
     },
     {
       "path": "domain/Direct.mrs",
-      "bytes": 656
+      "bytes": 615
     },
     {
       "path": "domain/Disney.mrs",
@@ -74,7 +74,7 @@
     },
     {
       "path": "domain/Facebook.mrs",
-      "bytes": 4274
+      "bytes": 4261
     },
     {
       "path": "domain/GameDownload.mrs",
@@ -146,7 +146,7 @@
     },
     {
       "path": "domain/Proxy.mrs",
-      "bytes": 204554
+      "bytes": 204588
     },
     {
       "path": "domain/SocialMedia.mrs",
@@ -304,7 +304,7 @@
     },
     {
       "path": "domain/Direct.txt",
-      "bytes": 977
+      "bytes": 906
     },
     {
       "path": "domain/Disney.txt",
@@ -320,7 +320,7 @@
     },
     {
       "path": "domain/Facebook.txt",
-      "bytes": 8638
+      "bytes": 8649
     },
     {
       "path": "domain/GameDownload.txt",
@@ -392,7 +392,7 @@
     },
     {
       "path": "domain/Proxy.txt",
-      "bytes": 475065
+      "bytes": 475076
     },
     {
       "path": "domain/SocialMedia.txt",

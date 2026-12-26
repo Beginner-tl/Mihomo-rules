@@ -1,5 +1,5 @@
 # NAME: Facebook
-# TOTAL: 471
+# TOTAL: 472
 # NOTE: base rule entries
 
 +.aboutfacebook.com
@@ -434,6 +434,7 @@
 +.lnstagram-help.com
 +.login-account.net
 +.markzuckerberg.com
++.meta.com
 +.midentsolutions.com
 +.mobilefacebook.com
 +.moneywithfacebook.com
