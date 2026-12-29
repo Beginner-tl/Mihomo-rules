@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T20:15:36.238314+00:00",
+  "generated_at": "2026-12-29T00:42:47.336135+00:00",
   "base_rules": {
     "branch": "release",
-    "commit": "84721944eb33052bba3a47074add499e9f62f8ef"
+    "commit": "2efce32d48ea405915f8bd1fdc86179c2cd7311a"
   },
   "mirrored_mrs": 58,
   "mirrored_txt": 58,
-  "derived_entries": 33937,
+  "derived_entries": 34045,
   "download_entries": 523,
   "custom_entries": {
     "CrossBorder": 27
@@ -14,7 +14,7 @@
   "mrs_artifacts": [
     {
       "path": "domain/AI.mrs",
-      "bytes": 3201
+      "bytes": 3297
     },
     {
       "path": "domain/Advertising.mrs",
@@ -50,11 +50,11 @@
     },
     {
       "path": "domain/Crypto.mrs",
-      "bytes": 5042
+      "bytes": 5040
     },
     {
       "path": "domain/Dev.mrs",
-      "bytes": 6984
+      "bytes": 7266
     },
     {
       "path": "domain/Direct.mrs",
@@ -82,11 +82,11 @@
     },
     {
       "path": "domain/GameStore.mrs",
-      "bytes": 10333
+      "bytes": 10533
     },
     {
       "path": "domain/Games.mrs",
-      "bytes": 11175
+      "bytes": 11394
     },
     {
       "path": "domain/Gemini.mrs",
@@ -98,7 +98,7 @@
     },
     {
       "path": "domain/Google.mrs",
-      "bytes": 8095
+      "bytes": 8085
     },
     {
       "path": "domain/HBO.mrs",
@@ -146,7 +146,7 @@
     },
     {
       "path": "domain/Proxy.mrs",
-      "bytes": 204588
+      "bytes": 204911
     },
     {
       "path": "domain/SocialMedia.mrs",
@@ -182,7 +182,7 @@
     },
     {
       "path": "domain/Tracking.mrs",
-      "bytes": 3925
+      "bytes": 4017
     },
     {
       "path": "domain/Twitter.mrs",
@@ -210,11 +210,11 @@
     },
     {
       "path": "ip/China.mrs",
-      "bytes": 24734
+      "bytes": 24727
     },
     {
       "path": "ip/Cloudflare.mrs",
-      "bytes": 5568
+      "bytes": 5603
     },
     {
       "path": "ip/Emby.mrs",
@@ -222,11 +222,11 @@
     },
     {
       "path": "ip/Facebook.mrs",
-      "bytes": 542
+      "bytes": 540
     },
     {
       "path": "ip/Google.mrs",
-      "bytes": 7729
+      "bytes": 7682
     },
     {
       "path": "ip/Netflix.mrs",
@@ -260,7 +260,7 @@
   "txt_artifacts": [
     {
       "path": "domain/AI.txt",
-      "bytes": 6477
+      "bytes": 6722
     },
     {
       "path": "domain/Advertising.txt",
@@ -296,11 +296,11 @@
     },
     {
       "path": "domain/Crypto.txt",
-      "bytes": 8685
+      "bytes": 8705
     },
     {
       "path": "domain/Dev.txt",
-      "bytes": 13154
+      "bytes": 13654
     },
     {
       "path": "domain/Direct.txt",
@@ -328,11 +328,11 @@
     },
     {
       "path": "domain/GameStore.txt",
-      "bytes": 20020
+      "bytes": 20439
     },
     {
       "path": "domain/Games.txt",
-      "bytes": 21326
+      "bytes": 21745
     },
     {
       "path": "domain/Gemini.txt",
@@ -344,7 +344,7 @@
     },
     {
       "path": "domain/Google.txt",
-      "bytes": 15894
+      "bytes": 15903
     },
     {
       "path": "domain/HBO.txt",
@@ -392,7 +392,7 @@
     },
     {
       "path": "domain/Proxy.txt",
-      "bytes": 475076
+      "bytes": 476557
     },
     {
       "path": "domain/SocialMedia.txt",
@@ -428,7 +428,7 @@
     },
     {
       "path": "domain/Tracking.txt",
-      "bytes": 6458
+      "bytes": 6616
     },
     {
       "path": "domain/Twitter.txt",
@@ -456,11 +456,11 @@
     },
     {
       "path": "ip/China.txt",
-      "bytes": 87278
+      "bytes": 86903
     },
     {
       "path": "ip/Cloudflare.txt",
-      "bytes": 14198
+      "bytes": 14263
     },
     {
       "path": "ip/Emby.txt",
@@ -472,7 +472,7 @@
     },
     {
       "path": "ip/Google.txt",
-      "bytes": 135534
+      "bytes": 136291
     },
     {
       "path": "ip/Netflix.txt",

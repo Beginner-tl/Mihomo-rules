@@ -1,5 +1,5 @@
 # NAME: Crypto
-# TOTAL: 500
+# TOTAL: 501
 # NOTE: base rule entries
 
 +.1inch.io
@@ -41,6 +41,7 @@
 +.binance.vision
 +.binanceapi.com
 +.binancecnt.com
++.binancefuture.com
 +.binanceru.net
 +.binancezh.be
 +.binancezh.biz
